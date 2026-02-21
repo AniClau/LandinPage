@@ -1,7 +1,8 @@
 import { Button } from "./button"
 export const Hero = () => {
   return (
-    <section className='-mt-20 relative z-10'>
+    <section className='-mt-20 relative z-10 mx-w-[450px] mx-auto
+    md:-mt-40'>
 
         <h1 className='text-center text-2xl font-Raleway font-bold
         px-2'>All your files in one 

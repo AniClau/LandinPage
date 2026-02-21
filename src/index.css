@@ -32,6 +32,5 @@
 }
 
 body{
-  @apply font-Open-Sans  bg-Gary-500
-    text-White
+  @apply font-Open-Sans  bg-Navy-850 text-White
 }

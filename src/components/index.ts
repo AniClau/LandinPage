@@ -3,5 +3,7 @@ export { Navbar } from "./navbar";
 export { Hero } from "./hero";
 export { Button } from "./button";
 export { Features } from "./features";
-export { MoreInfomation } from "./more-infomation";
+export { MoreInformation } from "./more-information";
 export { Testimonials } from "./testimonials";
+export { Form } from "./form";
+export { Footer } from "./footer/footer";
